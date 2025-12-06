@@ -1,4 +1,4 @@
-# Hamma Tlili — Junior DevOps Engineer
+# Mohamed Tlili — Junior DevOps Engineer
 
 🎓 IT Graduate | 🚀 DevOps • Cloud • Automation
 🌍 Tunisia
